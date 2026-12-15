@@ -1,0 +1,13 @@
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+.env
+.env.*
+!.env.example
+*.log
+*.trace
+playwright/.auth/
+coverage/
+.DS_Store
+Thumbs.db

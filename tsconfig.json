@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "types": ["node"],
+    "noEmit": true
+  },
+  "include": [
+    "tests/**/*.ts",
+    "src/**/*.ts",
+    "reporters/**/*.ts",
+    "playwright.config.ts"
+  ]
+}
